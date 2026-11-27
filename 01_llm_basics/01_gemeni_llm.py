@@ -1,6 +1,8 @@
-from langchain_opneai import GoogleGenerativeAI
+from langchain_google_genai import GoogleGenerativeAI
+
 from dotenv import load_dotenv
 load_dotenv()
+
 import os
 
 llm = GoogleGenerativeAI(

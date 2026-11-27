@@ -1,13 +1,3 @@
-# As we cover more and more examples and applications with prompt engineering, you will notice that certain elements make up a prompt.
-
-# A prompt contains any of the following elements:
-
-# Instruction - a specific task or instruction you want the model to perform
-
-# Context - external information or additional context that can steer the model to better responses
-
-# Input Data - the input or question that we are interested to find a response for
-
 from langchain_google_genai import GoogleGenerativeAI
 from dotenv import load_dotenv
 import os
@@ -17,8 +7,8 @@ load_dotenv()
 
 # Initialize the LLM
 llm = GoogleGenerativeAI(
-    model="gemini-1.5-flash",
-    google_api_key=os.getenv("GOOGLE_API_KEY")
+    model="gemini-3.5-flash-lite",
+    google_api_key=os.getenv("GEMINI_API_KEY")
 )
 
 # Elements of the prompt

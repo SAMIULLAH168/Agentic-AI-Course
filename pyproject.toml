@@ -1,14 +1,14 @@
 [project]
-name = "05-llm-integration"
+name = "agentic-ai-course"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "muhammadzuhaibdev", email = "hafizzuhaibazaad457@gmail.com"}
+    {name = "SamiUllah_Saif", email = "samideveloper313@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.13,<4.0"
 dependencies = ["langchain-google-genai (>=4.5.1,<5.0.0)", "python-dotenv (>=1.2.4,<2.0.0)"]
-
+package-mode = false
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

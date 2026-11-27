@@ -10,8 +10,8 @@ load_dotenv()
 top_p = float(input("Enter LLM Top_k: "))
 
 llm = GoogleGenerativeAI(
-     model="gemini-1.5-flash",
-     google_api_key=os.getenv("GOOGLE_API_KEY"),
+     model="gemini-3.5-flash-lite",
+     google_api_key=os.getenv("GEMINI_API_KEY"),
      top_p=top_p
 )
 

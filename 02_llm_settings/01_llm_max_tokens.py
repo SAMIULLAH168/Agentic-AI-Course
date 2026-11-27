@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 import os
 load_dotenv()
 
-max_output_tokens = input("Enter maximum tokens:")
+max_output_tokens = int(input("Enter maximum tokens:"))
 
 llm = GoogleGenerativeAI(
      model="gemini-3.5-flash-lite",
@@ -16,4 +16,4 @@ question = input("Enter you prompt: ")
 
 response = llm.invoke(question)
 
-print("Response", response)
+print(response)

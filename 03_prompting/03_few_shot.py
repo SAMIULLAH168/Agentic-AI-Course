@@ -8,11 +8,11 @@ load_dotenv()
 
 # Initialize the LLM
 llm = GoogleGenerativeAI(
-    model="gemini-1.5-flash",
-    google_api_key=os.getenv("GOOGLE_API_KEY")
-)
+     model="gemini-3.5-flash-lite",
+     google_api_key=os.getenv("GEMINI_API_KEY")
+     )
 
-user_input = input ("Enter input:")
+user_input = input ("Enter input: ")
 
 # Define the few-shot prompt with examples
 few_shot_prompt = f"""

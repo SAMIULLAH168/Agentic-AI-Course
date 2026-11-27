@@ -6,9 +6,9 @@ import os
 load_dotenv()
 
 llm = GoogleGenerativeAI(
-     model="gemini-1.5-flash",
-     google_api_key=os.getenv("GOOGLE_API_KEY")
-)
+     model="gemini-3.5-flash-lite",
+     google_api_key=os.getenv("GEMINI_API_KEY")
+     )
 
 result = llm.invoke("What is the capital of pakistan?")
 
