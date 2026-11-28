@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 import os
 load_dotenv()
 
-top_p = float(input("Enter LLM Top_k: "))
+top_p = float(input("Enter LLM Top_P: "))
 
 llm = GoogleGenerativeAI(
      model="gemini-3.5-flash-lite",
