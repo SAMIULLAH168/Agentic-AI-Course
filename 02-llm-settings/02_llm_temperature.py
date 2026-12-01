@@ -2,18 +2,9 @@
 
 '''Temperature - In short, the lower the temperature, the more deterministic the results in the sense that the highest probable next token is always picked. Increasing temperature could lead to more randomness, which encourages more diverse or creative outputs. You are essentially increasing the weights of the other possible tokens. In terms of application, you might want to use a lower temperature value for tasks like fact-based QA to encourage more factual and concise responses. For poem generation or other creative tasks, it might be beneficial to increase the temperature value.'''
 
-from dotenv import load_dotenv
+from config import get_llm
 
-import os
-
-load_dotenv()
-
-llm = GoogleGenerativeAI(
-     model="gemini-3.5-flash-lite",
-     google_api_key=os.getenv("GEMINI_API_KEY"),
-     temperature=0.7
-)
-
+llm = get_llm(temperature=0.7)
 
 question = input("Enter your prompt: ")
 
