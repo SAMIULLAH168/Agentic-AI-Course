@@ -7,7 +7,7 @@ authors = [
 ]
 readme = "README.md"
 requires-python = ">=3.13,<4.0"
-dependencies = ["langchain-google-genai (>=4.5.1,<5.0.0)", "python-dotenv (>=1.2.4,<2.0.0)", "openai-agents (>=0.26.0,<0.27.0)"]
+dependencies = ["langchain-google-genai (>=4.5.1,<5.0.0)", "python-dotenv (>=1.2.4,<2.0.0)", "openai-agents (>=0.26.0,<0.27.0)", "duckduckgo-search (>=8.1.1,<9.0.0)", "langchain (>=1.5.2,<2.0.0)", "langchain-community (>=0.4.2,<0.5.0)", "ddgs (>=9.16.1,<10.0.0)"]
 package-mode = false
 
 [build-system]
